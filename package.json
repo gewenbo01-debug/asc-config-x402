@@ -1,0 +1,28 @@
+{
+  "name": "asc-config-x402",
+  "version": "1.0.0",
+  "description": "App Store Connect & Xcode .storekit Config Automation Generator + Validator (IAPs, Subscriptions, 8-Locale Payloads, Fastlane Ruby, CLI, Remote MCP & x402 Base USDC).",
+  "type": "module",
+  "main": "server.js",
+  "bin": {
+    "asc-config-x402": "./bin/cli.mjs"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test/verify.mjs"
+  },
+  "keywords": [
+    "app-store-connect",
+    "storekit",
+    "ios-iap",
+    "in-app-purchase",
+    "fastlane",
+    "x402",
+    "mcp"
+  ],
+  "author": "GeWenbo (gewenbo.eth)",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  }
+}
