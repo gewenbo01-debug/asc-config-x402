@@ -2,7 +2,7 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.gewenbo01-debug/asc-config-x402",
   "title": "StoreKit & ASC Config x402 — App Store Connect IAP & Subscription Automation",
-  "description": "Validate and compile App Store Connect IAPs, subscription groups, Xcode .storekit v4 JSON, OpenAPI v1/v2 payloads, and Fastlane Ruby scripts.",
+  "description": "Validate and compile App Store Connect IAPs, subscriptions, Xcode .storekit v4 JSON & Fastlane.",
   "repository": {
     "url": "https://github.com/gewenbo01-debug/asc-config-x402",
     "source": "github"
