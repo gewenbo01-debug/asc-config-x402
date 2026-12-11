@@ -1,5 +1,7 @@
 # StoreKit & ASC Config x402 · App Store Connect Automation
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-gewenbo01-debug-asc-config-x402-0876979d/badge.svg)](https://www.tensorblock.co/mcp/servers/github-gewenbo01-debug-asc-config-x402-0876979d)
+
 Validate and compile **Apple App Store Connect** In-App Purchases, Subscription Groups, **Xcode `.storekit` v4 JSON**, **OpenAPI v1/v2 payloads**, and **Fastlane Spaceship Ruby scripts** from one CSV or JSON catalog.
 
 ## Links
